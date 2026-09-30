@@ -7,7 +7,7 @@ description: >-
   subscriptions, acceptable use, and how camera-verified exercise unlocking
   works.
 eyebrow: Legal
-last_updated: September 1, 2026
+last_updated: September 30, 2026
 ---
 
 ## Agreement to Terms
@@ -72,11 +72,14 @@ Premium currently includes:
 
 Exercise sessions are deleted from your device after 90 days on both tiers (see the Privacy Policy), so premium extends how much of that window you can view — it does not extend how long data is kept. We may change which features are included in premium; material changes will be reflected here.
 
+### Free Trial
+A subscription may start with a free trial, as shown on the purchase screen. Free trials are offered by Apple or Google and are usually available once per store account. When the trial ends, the subscription starts and you are charged at the price shown unless you have cancelled: on the App Store, cancel at least 24 hours before the trial ends; on Google Play, cancel before the trial ends. Cancel in your App Store or Google Play subscription settings.
+
 ### Auto-Renewal
 Subscriptions automatically renew at the end of each billing period unless cancelled at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period.
 
 ### Cancellation
-You can cancel your subscription at any time through your device's subscription management settings (App Store or Google Play). Cancellation takes effect at the end of the current billing period — you retain access to premium features until then.
+You can cancel your subscription at any time through your device's subscription management settings (App Store or Google Play). Cancellation takes effect at the end of the current billing period — you retain access to premium features until then. Deleting your FitToll account does not cancel your subscription.
 
 ### Refunds
 Refund requests are handled by the Apple App Store or Google Play Store according to their respective refund policies. We do not process refunds directly.

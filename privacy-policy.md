@@ -7,7 +7,7 @@ description: >-
   video is recorded, nothing is uploaded, and camera frames never leave
   your phone.
 eyebrow: Legal
-last_updated: September 1, 2026
+last_updated: September 30, 2026
 ---
 
 ## Introduction
@@ -44,7 +44,7 @@ FitToll is developed and maintained by Aurobindo Gupta ("we", "us", "our"). If y
 
 - **Health Data:** While FitToll involves physical exercise, we do not integrate with Apple Health, Google Fit, or any health data platform.
 
-- **Analytics or Tracking:** We do not use third-party behavioral analytics SDKs (such as Google Analytics, Mixpanel, or Amplitude), advertising SDKs, or cross-app tracking tools. Firebase Analytics is included on Android only as a transitive dependency of Firebase Crashlytics (for crash breadcrumbs); we do not collect or consume any behavioral analytics data. RevenueCat (used for subscription billing) collects standard device metadata necessary for entitlement management — see the Third-Party Services section below for the full disclosure. We use Firebase Crashlytics for crash diagnostics — see the Crashlytics section below.
+- **Analytics or Tracking:** We do not use third-party behavioral analytics SDKs (such as Google Analytics, Mixpanel, or Amplitude), advertising SDKs, or cross-app tracking tools. Neither app includes Firebase Analytics. (Android versions before 1.5.1 included it, and it sent basic app-usage events — such as app opens and screen views — to Google.) RevenueCat (used for subscription billing) collects standard device metadata necessary for entitlement management — see the Third-Party Services section below for the full disclosure. We use Firebase Crashlytics for crash diagnostics — see the Crashlytics section below.
 
 ## How We Use Your Data
 
@@ -133,6 +133,15 @@ Each of these services has its own privacy policy. We encourage you to review th
 
 - [Google Privacy Policy](https://policies.google.com/privacy)
 - [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
+- [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/)
+
+## Payments and Subscriptions
+
+FitToll Premium is sold through the Apple App Store (iOS) and Google Play (Android). Apple or Google takes the payment using the payment method in your Apple or Google account. We never see, receive or store your card or bank details.
+
+We use RevenueCat to turn Premium on for your account. When you buy, renew or restore a subscription, RevenueCat receives your purchase history from Apple or Google, linked to your FitToll account ID. We use it only to give you Premium and to restore it when you sign in on another device.
+
+Cancelling, refunds and billing questions are handled by Apple or Google — see our [Terms of Use](/terms-of-use/).
 
 ## Device Permissions
 
@@ -185,7 +194,7 @@ For users in the European Economic Area, the applicable minimum age may be up to
 You have the following rights regarding your data:
 
 - **Access:** You can view all your data directly within the app (exercise history, preferences, statistics).
-- **Deletion:** You can permanently delete your account directly from within the app: open **Settings** (profile icon on Home), scroll to the bottom, and tap **Delete Account**. This irreversibly deletes your Firebase authentication record. Local app data (blocking config, exercise history, statistics) stays on your device until you uninstall the app or clear app data. If you cannot access the in-app option for any reason, you can also request deletion by emailing support@fittoll.com.
+- **Deletion:** You can permanently delete your account directly from within the app: open **Settings** (profile icon on Home), scroll to the bottom, and tap **Delete Account**. This irreversibly deletes your Firebase authentication record. Local app data (blocking config, exercise history, statistics) stays on your device until you uninstall the app or clear app data. If you cannot access the in-app option for any reason, you can also request deletion by emailing support@fittoll.com. Deleting your account does not cancel a subscription — cancel it in your App Store or Google Play subscription settings. Your purchase records stay with Apple or Google, and your subscription record at RevenueCat is not deleted automatically; email support@fittoll.com and we will delete it.
 - **Portability:** Since your data is stored locally on your device, you already have direct access to it.
 - **Opt-Out:** You can stop using any feature at any time. Uninstalling the app removes all local data.
 
@@ -194,7 +203,7 @@ You have the following rights regarding your data:
 If you are located in the European Union or European Economic Area, you have additional rights under the General Data Protection Regulation (GDPR), including the right to access, rectify, erase, restrict processing, and data portability. To exercise these rights, contact us at support@fittoll.com.
 
 Our legal bases for processing your data under GDPR Article 6 are:
-- **Contractual necessity** (Art. 6(1)(b)): Account creation, authentication, and core app functionality
+- **Contractual necessity** (Art. 6(1)(b)): Account creation, authentication, subscriptions and core app functionality
 - **Legitimate interest** (Art. 6(1)(f)): Exercise verification for app blocking (the core service you signed up for)
 
 ### For California Users (CCPA)
