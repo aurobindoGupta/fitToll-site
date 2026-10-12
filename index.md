@@ -10,9 +10,10 @@ faq:
       on how that works in [AI rep counter](/ai-rep-counter/).
   - q: Can I skip the exercise?
     a: >-
-      There's no skip button. You get three emergency bypasses a day, and each
-      one doubles the reps on a later unlock; the doubling clears after a clean
-      unlock. Try a fourth and your blocking setup resets.
+      There's no skip button. You get two emergency bypasses a day. Each one
+      doubles the reps for every blocked app, up to four times the usual
+      number, until you finish one exercise unlock. A third is refused — you
+      would have to turn blocking off in FitToll yourself.
   - q: Does my camera video go anywhere?
     a: >-
       No. Nothing is recorded and nothing is uploaded. Detection runs on your
@@ -92,8 +93,8 @@ Fifteen minutes means fifteen minutes on the clock, starting when the app unlock
 </div>
 
 <div class="fact" markdown="1">
-#### Three bypasses a day, and each costs you
-Every emergency bypass doubles the reps on a later unlock, and the doubling clears after a clean one. Try a fourth and your blocking setup resets.
+#### Two bypasses a day, and each costs you
+Each emergency bypass doubles the reps for every blocked app, up to four times the usual number, until you finish one exercise unlock. A third is refused: you would have to turn blocking off yourself.
 </div>
 
 </div>

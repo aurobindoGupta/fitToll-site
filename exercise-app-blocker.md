@@ -82,14 +82,16 @@ open indefinitely for someone who only dips in.
 
 ## When you genuinely cannot do reps
 
-There are three emergency bypasses a day. They exist because sometimes you
+There are two emergency bypasses a day. They exist because sometimes you
 need an app now and a floor is not available.
 
-They are not free. Each bypass doubles the reps on a later unlock, and the
-doubling clears after one clean unlock at the higher price. Try a fourth and
-your blocking setup resets, so you have to deliberately build it again.
+They are not free. Each one doubles the reps for every blocked app, up to four
+times the usual number, and the extra reps clear after one finished exercise
+unlock at the higher price. A third is refused, so getting in without exercise
+means turning blocking off in FitToll yourself.
 
-The design goal is that a bypass is always available and never comfortable.
+The design goal is that a bypass is there for a real emergency and never
+comfortable.
 
 ## What runs on your phone and what does not
 

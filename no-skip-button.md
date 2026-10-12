@@ -3,25 +3,26 @@ layout: page
 title: No Skip Button
 seo_title: "The App Blocker With No Skip Button | FitToll"
 description: >-
-  Most app blockers have a way out. FitToll has no skip button — three
-  emergency bypasses a day, and each one doubles the reps on a later unlock.
+  Most app blockers have a way out. FitToll has no skip button — two
+  emergency bypasses a day, and each one doubles the reps, up to four times
+  the usual number.
 eyebrow: Guide
 faq:
   - q: Is there really no skip button?
     a: >-
       There is no button that dismisses the gate and opens the app. What exists
-      instead is an emergency bypass, limited to three a day, and each one
-      raises the price of a later unlock.
+      instead is an emergency bypass, limited to two a day, and each one
+      raises the price of a later unlock, up to four times the usual reps.
   - q: What happens when I use a bypass?
     a: >-
-      Using a bypass unlocks the app, and the reps are doubled on a later unlock.
-      The doubling clears after you complete one clean unlock at the higher
-      number.
-  - q: What happens after all three are used?
+      Using a bypass unlocks the app, and the reps double for every blocked app,
+      up to four times the usual number. The extra reps clear after you finish
+      one exercise unlock at the higher number.
+  - q: What happens after both are used?
     a: >-
-      Trying a fourth resets your blocking setup. You have to deliberately
-      choose your apps and blocking settings again, which is a decision rather
-      than a reflex.
+      A third bypass is refused. To open a blocked app without exercise you have
+      to open FitToll and turn blocking off yourself. That is a decision rather
+      than a reflex. The limit resets at midnight.
   - q: Can I just uninstall the app?
     a: >-
       Yes. It's your phone. FitToll is designed to beat the unthinking reach for
@@ -51,23 +52,24 @@ problem, and none of the effect.
 
 ## What FitToll has instead
 
-Three emergency bypasses a day.
+Two emergency bypasses a day.
 
 They exist for real situations. You need directions and you are on a train.
-You need to message someone and there is no floor. Refusing to open in those
-moments would just get the app deleted, and an uninstalled blocker blocks
-nothing.
+You need to message someone and there is no floor. Never letting you through
+in those moments would just get the app deleted, and an uninstalled blocker
+blocks nothing.
 
-So the bypass is always available. It is simply never free:
+So there are two a day, and neither is free:
 
-- **Using one doubles the reps** on a later unlock.
-- **The doubling clears after one clean unlock** at the higher number.
-  Waiting does not clear it.
-- **A fourth resets your blocking setup.** Your blocked apps and blocking
-  settings are cleared and you have to choose them again deliberately.
+- **Each one doubles the reps** for every blocked app, up to four times the
+  usual number.
+- **The extra reps clear after you finish one exercise unlock** at the higher
+  number. Waiting does not clear them.
+- **A third is refused.** To get in without exercise you have to open
+  FitToll and turn blocking off yourself. The limit resets at midnight.
 
-The result is that the escape hatch stays open, and reaching for it costs
-enough that the reflex does not learn it.
+The result is that the escape hatch is there for a real emergency, and
+reaching for it costs enough that the reflex does not learn it.
 
 ## What the strictness levels actually control
 

@@ -54,8 +54,9 @@ you set.
 The timer is one part of a system that is deliberately hard to talk your way
 past:
 
-- **No skip button.** Three emergency bypasses a day, and each doubles the reps
-  on a later unlock. More on
+- **No skip button.** Two emergency bypasses a day, and each one doubles the
+  reps for every blocked app, up to four times the usual number, until you
+  finish an exercise unlock. More on
   [why there is no skip button]({{ '/no-skip-button/' | relative_url }}).
 - **Reps that cannot be faked.** Counting reads joint angles rather than
   motion, and half-reps do not count.
