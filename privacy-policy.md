@@ -128,6 +128,8 @@ FitToll uses the following third-party services:
 | [RevenueCat](https://www.revenuecat.com/privacy/) | Subscription management and billing | Firebase UID, purchase transactions, device metadata |
 | Sign in with Google | Optional login method | Authentication credentials (handled by Google) |
 | Sign in with Apple | Optional login method (iOS) | Authentication credentials (handled by Apple) |
+| Apple App Store (iOS) | Checks whether a newer version of FitToll is available | FitToll's public App Store ID; your IP address (in transit, to Apple) |
+| Google Play (Android) | Checks whether a newer version of FitToll is available, through the Play Store app on your phone | FitToll's package name (handled by Google Play) |
 
 Each of these services has its own privacy policy. We encourage you to review them:
 
