@@ -122,7 +122,7 @@ FitToll uses the following third-party services:
 | Service | Purpose | Data Shared |
 |---------|---------|-------------|
 | Firebase Authentication | User login and account management | Email address, authentication tokens |
-| Firebase Cloud Functions | Promo code validation, trial entitlement | Promo code text, email address, account identifier, authentication token, App Check token |
+| Firebase Cloud Functions | Promo code validation (earlier app versions), trial entitlement | Promo code text, email address, account identifier, authentication token, App Check token |
 | Firebase Crashlytics | Crash diagnostics | Stack traces, device model, OS version, app version, installation UUID, IP address (transit only) |
 | [RevenueCat](https://www.revenuecat.com/privacy/) | Subscription management and billing | Firebase UID, purchase transactions, device metadata |
 | Sign in with Google | Optional login method | Authentication credentials (handled by Google) |
