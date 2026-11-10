@@ -24,8 +24,8 @@ The privacy policy and terms hosted here are the versions linked from the app st
 A small [Jekyll](https://jekyllrb.com/) site built on the `minima` theme with a custom dark design layer.
 
 ```
-index.md              Landing page — how the gate works, why it can't be
-                      cheated, where to get it, pricing, support
+index.md              Landing page — how the gate works, how reps are
+                      counted, where to get it, pricing, support
 privacy-policy.md     Privacy Policy
 terms-of-use.md       Terms of Use
 

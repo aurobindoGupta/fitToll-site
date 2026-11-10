@@ -3,16 +3,18 @@ layout: page
 title: AI Rep Counter
 seo_title: "AI Rep Counter — On-Device Rep Counting | FitToll"
 description: >-
-  How FitToll counts reps: on-device pose detection reads real joint angles, so
-  shaking the phone does nothing. Push-ups and squats, offline, nothing uploaded.
+  How FitToll counts push-ups and squats: on-device pose detection reads your
+  body, not taps or motion sensors. Counting works offline, and no video is
+  recorded.
 eyebrow: Guide
 faq:
   - q: What does the AI actually do?
     a: >-
-      It finds where your joints are in each camera frame. FitToll turns those
-      positions into angles — your elbow for push-ups, your knees for squats —
-      and counts a rep when you go down as far as your strictness level requires
-      and come back up.
+      It finds where your joints are in each camera frame. In side view FitToll
+      turns those positions into angles — your elbow for push-ups, your knees
+      for squats. In front view it measures how far your shoulders (push-ups)
+      or hips (squats) drop. Either way, it counts a rep when you go down as far
+      as your strictness level requires and come back up.
   - q: Which AI does it use?
     a: >-
       Apple Vision on iOS and Google's ML Kit pose detection on Android. Both
@@ -20,34 +22,33 @@ faq:
   - q: Does it work without internet?
     a: >-
       Yes. Counting is entirely on-device, so it works in airplane mode.
-  - q: Can it be fooled?
+  - q: Does it use taps or the phone's motion sensors?
     a: >-
-      Not by motion. The counter reads joint angles, so shaking the phone,
-      waving at the camera, or tapping the screen produces nothing. You have to
-      actually do the rep.
+      No. Counting comes only from pose detection of your body in the camera
+      feed, so the camera has to see you move.
   - q: Which exercises can it count?
     a: >-
       Push-ups and squats. Both are included free.
   - q: Is my camera footage stored?
     a: >-
-      No video is recorded and nothing is uploaded. Frames are processed and
-      discarded on your phone.
+      No. No video is recorded, and no camera frames leave your phone. Frames
+      are processed and discarded on the device.
 ---
 
 "AI rep counter" covers a lot of things. Some count taps. Some watch the
 accelerometer and take your word for it. FitToll's reads your body.
 
-## Joints, not motion
+## Your body, not the phone
 
 Each camera frame goes to an on-device pose model, which returns the
-positions of your joints — shoulders, elbows, hips, knees. FitToll turns
-those into angles and watches the angles move.
+positions of your joints — shoulders, elbows, hips, knees. In side view
+FitToll turns those into angles and watches the angles move. In front view
+it watches how far your shoulders (push-ups) or hips (squats) drop.
 
 That distinction is the whole design. A counter reading acceleration can't
-tell a push-up from a phone being shaken, because both are just motion. A
-counter reading your elbow angle can, because a shaken phone doesn't bend
-your arm. Waving at the camera doesn't either. Neither does tapping the
-screen.
+tell a push-up from a phone bouncing in a pocket, because both are just motion.
+FitToll doesn't read the phone's motion sensors or count taps. It counts
+from your body, so the camera has to see you move.
 
 ## A rep is a full circuit
 
@@ -81,9 +82,9 @@ visible.
 ## On-device, and that's the point
 
 Apple Vision on iOS. ML Kit on Android. Both run locally. No video is
-recorded, nothing is uploaded, camera frames are discarded as they're
-processed, and the whole thing works in airplane mode — which is the
-simplest way to prove nothing is being sent anywhere.
+recorded, and no camera frames leave your phone: they're discarded as
+they're processed. Counting works in airplane mode, because it doesn't need
+a server.
 
 ## Where to start
 
@@ -93,8 +94,9 @@ cover camera placement and what counts for each.
 You don't need to block anything to use it: **Test Exercise** on the home
 screen runs a session on its own. But the counter exists because FitToll is
 an app blocker — you pick the apps you lose time to, and reps are the toll
-to open one. A counter you can trick would make the whole thing pointless,
-which is why it counts the way it does.
+to open one. A counter that counted taps or read the phone's motion sensors
+would make the whole thing pointless, which is why FitToll counts from your
+body instead.
 
 {% include faq.html %}
 

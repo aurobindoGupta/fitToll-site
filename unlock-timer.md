@@ -58,11 +58,11 @@ past:
   reps for every blocked app, up to four times the usual number, until you
   finish an exercise unlock. More on
   [why there is no skip button]({{ '/no-skip-button/' | relative_url }}).
-- **Reps that cannot be faked.** Counting reads joint angles rather than
-  motion, and a rep counts only when it goes as low as your strictness level
-  requires.
-- **Nothing leaves the phone.** Pose detection runs on-device and works in
-  airplane mode. No video is recorded or uploaded.
+- **Reps counted from your body.** On-device pose detection does the
+  counting, not taps or the phone's motion sensors, and a rep counts only
+  when it goes as low as your strictness level requires.
+- **Camera frames stay on the phone.** Pose detection runs on-device and
+  works in airplane mode. No video is recorded or uploaded.
 
 ## Window lengths
 

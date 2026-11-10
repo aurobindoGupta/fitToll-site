@@ -2,9 +2,9 @@
 
 > An app blocker that charges a physical toll. When you open an app you've
 > blocked, FitToll's gate covers it and asks for push-ups or squats,
-> counted by your camera. Pose detection reads real joint angles, so the reps
-> have to be real. Everything runs on the device — no video is recorded and
-> nothing is uploaded.
+> counted by your camera. On-device pose detection reads your body's
+> movement, not taps or the phone's motion sensors. No video is recorded, and
+> no camera frames leave the phone.
 
 FitToll is available on iOS (16.0+) and Android (8.0+). Developed by Aurobindo
 Gupta. Tagline: "Pay the toll to scroll."
@@ -13,8 +13,10 @@ Gupta. Tagline: "Pay the toll to scroll."
 
 - Pose detection runs on-device: Apple Vision on iOS, Google ML Kit on Android.
   It works in airplane mode.
-- The counter tracks joint angles, not motion — shaking the phone, waving at the
-  camera, or tapping the screen produces no reps.
+- In side view the counter reads joint angles (elbow for push-ups, knee for
+  squats); in front view it counts from how far your shoulders (push-ups) or
+  hips (squats) drop. It does not count taps or read the phone's motion
+  sensors.
 - A rep counts only when you go down as far as your strictness level requires
   and come back up. Beginner, the default, accepts shallower reps than
   Intermediate and Pro.
@@ -57,7 +59,7 @@ Gupta. Tagline: "Pay the toll to scroll."
 - [Exercise app blocker](https://fittoll.com/exercise-app-blocker/): what FitToll
   does, how the gate works, what is free.
 - [No skip button](https://fittoll.com/no-skip-button/): why there is no skip,
-  how the two emergency bypasses work, and why reps cannot be faked.
+  how the two emergency bypasses work, and how reps are counted.
 - [Unlock timer](https://fittoll.com/unlock-timer/): how the unlock window works
   and why it runs on real time.
 - [AI rep counter](https://fittoll.com/ai-rep-counter/): how the on-device pose

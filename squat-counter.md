@@ -3,9 +3,8 @@ layout: page
 title: AI Squat Counter
 seo_title: "AI Squat Counter — Camera Counts Your Squats | FitToll"
 description: >-
-  A squat counter that watches your knees with on-device pose detection. Your
-  strictness level sets how deep each squat must go, front view calibrates to
-  you each session, and nothing is uploaded.
+  An on-device squat counter: your strictness level sets how deep each squat
+  must go, front view calibrates to you each session, and no video is recorded.
 eyebrow: Guide
 faq:
   - q: Where do I put the phone?
@@ -34,8 +33,8 @@ faq:
       exercises.
   - q: Does any video leave my phone?
     a: >-
-      No. Nothing is recorded, nothing is uploaded, and detection runs on the
-      device. It works in airplane mode.
+      No. No video is recorded, no camera frames leave your phone, and
+      detection runs on the device. It works in airplane mode.
 ---
 
 A squat is harder to count than a push-up. Bodies are different heights,
@@ -75,11 +74,11 @@ Three strictness levels — Beginner, Intermediate, Pro — decide how deep
 "down" has to be, because your squat and mine are probably not the same
 squat.
 
-## Nothing leaves your phone
+## Camera frames stay on your phone
 
-No video is recorded and nothing is uploaded. Pose detection runs locally
-on your device, camera frames are discarded as they're processed, and the
-whole thing works offline.
+No video is recorded, and no camera frames leave your phone. Pose detection
+runs locally on your device, frames are discarded as they're processed, and
+counting works offline.
 
 ## Using it on its own
 
@@ -89,9 +88,9 @@ matters.
 
 ## Why the count has to be honest
 
-FitToll blocks the apps you lose time to, and reps are how you get in. A
-counter you can fool is a blocker you can walk through, so there's no
-tapping, no accelerometer, and no skip button.
+FitToll blocks the apps you lose time to, and reps are how you get in. It's
+built so the easy way out is doing the reps: there's no tapping, no
+accelerometer, and no skip button.
 
 The same engine counts [push-ups](/push-up-counter/), and there's more on
 how it works in [AI rep counter](/ai-rep-counter/).

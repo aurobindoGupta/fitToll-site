@@ -79,12 +79,12 @@ demands before it accepts a rep. Pro wants a fuller rep than Beginner does.
 They do not change how many reps you owe, and they are not a paywall — all
 three are on the free tier, for both exercises.
 
-## The other thing that has no shortcut
+## How the reps are counted
 
-The counter reads joint angles rather than motion, so the reps themselves
-cannot be faked. Shaking the phone, waving at the camera, or tapping the
-screen changes no angle and produces no rep. A rep lands only after you go
-down as far as your strictness level requires and come back up.
+The counter reads your body with on-device pose detection, not taps or the
+phone's motion sensors, so the camera has to see you move. A rep
+lands only after you go down as far as your strictness level requires and
+come back up.
 
 In side view, push-ups add a hip-angle check at the bottom that flags a sag.
 On Intermediate and Pro a sagging rep does not count; on Beginner it still

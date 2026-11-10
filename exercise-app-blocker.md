@@ -25,7 +25,9 @@ faq:
       limit and allows longer unlock durations.
   - q: Does it need an internet connection?
     a: >-
-      No. Pose detection runs on your phone, so counting works in airplane mode.
+      Not for rep counting or blocking. Pose detection runs on your phone, so
+      counting works in airplane mode. Signing in needs a connection, and so
+      does checking a Premium subscription.
   - q: What stops me from just deleting the app?
     a: >-
       Nothing — you own your phone. FitToll is built to beat the reflex to open
@@ -42,28 +44,25 @@ You pick the apps you want blocked. When you open one, FitToll's gate covers
 it.
 
 The camera watches you through an on-device pose model — Apple Vision on
-iOS, Google ML Kit on Android. It reads the angles at your joints and
-counts a rep when you go down as far as your strictness level requires and
-come back up. When you reach your rep target, the blocked app unlocks.
+iOS, Google ML Kit on Android. It tracks your joints and counts a rep when
+you go down as far as your strictness level requires and come back up. When you reach your rep target, the blocked app unlocks.
 
 There is no button that skips this.
 
-## Why it counts joint angles instead of motion
+## Why it reads your body, not the accelerometer
 
-A counter that reads the accelerometer counts anything that shakes. That
-makes it trivially cheatable, and it also makes it wrong — it cannot tell a
-push-up from a phone bouncing in a pocket.
+A counter that reads the accelerometer counts anything that shakes, so it
+cannot tell a push-up from a phone bouncing in a pocket.
 
-FitToll reads the geometry of your body instead. Push-ups are counted from
-your elbow angle, with a hip-angle check at the bottom that flags a sag (on
-Intermediate and Pro a sagging rep does not count). Squats calibrate to your
-body and your distance from the camera at the start of every session, then
-count from knee angle.
+FitToll reads the geometry of your body instead. In side view, push-ups are
+counted from your elbow angle, with a hip-angle check at the bottom that
+flags a sag (on Intermediate and Pro a sagging rep does not count), and
+squats from your knee angle. In front view, reps count from how far your
+shoulders (push-ups) or hips (squats) drop, and squats calibrate to your
+body and your distance from the camera at the start of every session.
 
-Two consequences follow. Shaking the phone, waving at the camera, or tapping
-the screen produces no reps, because none of those change a joint angle. And
-a rep lands only after you go down as far as your strictness level requires
-and come back up.
+Two consequences follow. Taps produce no reps: the camera has to see you move. And a rep lands only after you go down as far as your
+strictness level requires and come back up.
 
 ## Three strictness levels
 
@@ -98,7 +97,7 @@ comfortable.
 
 Camera frames are processed on the device and discarded. No image, no video,
 and no pose data is recorded or uploaded. Counting works with the phone in
-airplane mode, which is the simplest way to confirm nothing is leaving it.
+airplane mode, because it doesn't need a server.
 
 Exercise sessions are stored on the device and deleted after 90 days on both
 the free and paid tiers.

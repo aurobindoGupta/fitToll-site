@@ -3,11 +3,13 @@ layout: home
 title: FitToll
 seo_title: "FitToll — Pay the Toll to Scroll | Exercise App Blocker"
 faq:
-  - q: Does it really detect push-ups, or can I fake it?
+  - q: How does it count push-ups?
     a: >-
-      It reads your joint angles with on-device pose detection, so shaking the
-      phone or waving at the camera does nothing — you have to do the rep. More
-      on how that works in [AI rep counter](/ai-rep-counter/).
+      On-device pose detection tracks your body in the camera feed. In side
+      view it reads your elbow angle; in front view it measures how far your
+      shoulders drop. A rep counts only when you go as low as your strictness
+      level requires and come back up. More on how that works in
+      [AI rep counter](/ai-rep-counter/).
   - q: Can I skip the exercise?
     a: >-
       There's no skip button. You get two emergency bypasses a day. Each one
@@ -16,8 +18,8 @@ faq:
       would have to turn blocking off in FitToll yourself.
   - q: Does my camera video go anywhere?
     a: >-
-      No. Nothing is recorded and nothing is uploaded. Detection runs on your
-      phone and frames never leave it. It works in airplane mode.
+      No. No video is recorded, and no camera frames leave your phone.
+      Detection runs on the device, and it works in airplane mode.
   - q: Which exercises can it count?
     a: >-
       Push-ups and squats, both free. See the
@@ -71,20 +73,20 @@ Hit the target and the app unlocks.
 
 <section class="strip strip-alt" markdown="1">
 
-## Why it can't be cheated
+## Built so the easy way out is the reps
 
 The counting is the whole product, so it had to be honest.
 
 <div class="facts" markdown="1">
 
 <div class="fact" markdown="1">
-#### It reads your joints, not your motion
-On-device pose detection tracks real joint angles. Shaking the phone does nothing. Neither does waving at it.
+#### It reads your body, not the phone
+On-device pose detection tracks your joints. It doesn't count taps or read the phone's motion sensors: the camera has to see you move.
 </div>
 
 <div class="fact" markdown="1">
-#### Nothing leaves your phone
-No video is recorded and nothing is uploaded. The detection runs locally, and it works in airplane mode.
+#### Camera frames stay on your phone
+No video is recorded, and no camera frames leave your phone. The detection runs locally, and it works in airplane mode.
 </div>
 
 <div class="fact" markdown="1">

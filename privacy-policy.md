@@ -4,8 +4,7 @@ title: Privacy Policy
 seo_title: "Privacy Policy | FitToll"
 description: >-
   How FitToll handles your data. Pose detection runs on your device — no
-  video is recorded, nothing is uploaded, and camera frames never leave
-  your phone.
+  video is recorded, and camera frames never leave your phone.
 eyebrow: Legal
 last_updated: September 30, 2026
 ---
