@@ -85,22 +85,22 @@ The counting is the whole product, so it had to be honest.
 <div class="facts" markdown="1">
 
 <div class="fact" markdown="1">
-#### It reads your body, not the phone
+### It reads your body, not the phone
 On-device pose detection tracks your joints. It doesn't count taps or read the phone's motion sensors: the camera has to see you move.
 </div>
 
 <div class="fact" markdown="1">
-#### Camera frames stay on your phone
+### Camera frames stay on your phone
 No video is recorded, and no camera frames leave your phone. The detection runs locally, and it works in airplane mode.
 </div>
 
 <div class="fact" markdown="1">
-#### The clock does not pause
+### The clock does not pause
 Fifteen minutes means fifteen minutes on the clock, starting when the app unlocks. Closing the app does not pause it, and unused minutes are not saved.
 </div>
 
 <div class="fact" markdown="1">
-#### Two bypasses a day, and each costs you
+### Two bypasses a day, and each costs you
 Each emergency bypass doubles the reps for every blocked app, up to four times the usual number, until you finish one exercise unlock. A third is refused: you would have to turn blocking off yourself.
 </div>
 
