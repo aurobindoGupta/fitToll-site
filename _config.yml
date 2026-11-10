@@ -22,9 +22,10 @@ plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
 
-# Header nav: the three pages we want to rank. Legal lives in the footer nav.
+# Header nav: the pages we want to rank. Legal lives in the footer nav.
 header_pages:
   - exercise-app-blocker.md
+  - stop-doomscrolling.md
   - no-skip-button.md
   - unlock-timer.md
 

@@ -56,6 +56,8 @@ Gupta. Tagline: "Pay the toll to scroll."
 ## Pages
 
 - [Home](https://fittoll.com/): what FitToll is, how the gate works, pricing.
+- [Stop doomscrolling](https://fittoll.com/stop-doomscrolling/): FitToll as a
+  scroll blocker for whole apps, what one unlock costs, and how to start.
 - [Exercise app blocker](https://fittoll.com/exercise-app-blocker/): what FitToll
   does, how the gate works, what is free.
 - [No skip button](https://fittoll.com/no-skip-button/): why there is no skip,

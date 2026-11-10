@@ -3,6 +3,11 @@ layout: home
 title: FitToll
 seo_title: "FitToll — Pay the Toll to Scroll | Exercise App Blocker"
 faq:
+  - q: Is FitToll a scroll blocker?
+    a: >-
+      Yes, for whole apps. It blocks the apps you doomscroll, not just the feed
+      or Reels inside them, until you do your reps. More in
+      [stop doomscrolling](/stop-doomscrolling/).
   - q: How does it count push-ups?
     a: >-
       On-device pose detection tracks your body in the camera feed. In side
