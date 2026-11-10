@@ -57,8 +57,8 @@ going down, the bottom your strictness level sets, then back through the
 top. Only the complete trip counts. Stop short of that bottom and the number
 stays put.
 
-Readings are smoothed across recent frames, so one glitchy frame can't
-invent a rep or drop one.
+Readings are averaged over the last few frames, which damps a single
+glitchy frame.
 
 ## It measures you, not a template
 
