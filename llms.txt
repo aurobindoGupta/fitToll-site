@@ -15,11 +15,14 @@ Gupta. Tagline: "Pay the toll to scroll."
   It works in airplane mode.
 - The counter tracks joint angles, not motion — shaking the phone, waving at the
   camera, or tapping the screen produces no reps.
-- Half-reps do not count. A rep requires the full range of movement.
-- Push-ups add a hip-angle form check at the bottom, which distinguishes a
-  push-up from a sag. Squats calibrate to your body and distance at the start of
-  every session, and offer a front view (counts reps) or side view (counts reps
-  and checks form).
+- A rep counts only when you go down as far as your strictness level requires
+  and come back up. Beginner, the default, accepts shallower reps than
+  Intermediate and Pro.
+- In side view, push-ups add a hip-angle form check at the bottom that flags a
+  sag; on Intermediate and Pro a sagging rep does not count. Both exercises
+  offer a front view (counts reps) or side view (counts reps and checks form);
+  in front view, squats calibrate to your body and distance at the start of
+  every session.
 - Three strictness levels: Beginner, Intermediate, Pro.
 - Each unlock is a fixed window of real time, counted from the moment the app
   unlocks. Closing the app does not pause it and unused minutes are not saved.
@@ -60,8 +63,8 @@ Gupta. Tagline: "Pay the toll to scroll."
 - [AI rep counter](https://fittoll.com/ai-rep-counter/): how the on-device pose
   detection counts a rep, and why motion-based counters can be fooled.
 - [Push-up counter](https://fittoll.com/push-up-counter/): camera placement, what
-  counts as a rep, the hip-angle form check.
-- [Squat counter](https://fittoll.com/squat-counter/): per-session calibration,
+  counts as a rep, the side-view hip-angle form check.
+- [Squat counter](https://fittoll.com/squat-counter/): front-view calibration,
   front view vs side view, camera placement.
 - [Privacy policy](https://fittoll.com/privacy-policy/)
 - [Terms of use](https://fittoll.com/terms-of-use/)

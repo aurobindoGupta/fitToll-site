@@ -57,12 +57,12 @@ Tap one and FitToll's gate covers it.
 
 <div class="step" markdown="1">
 ### Earn
-Push-ups or squats, counted live by your camera. Half-reps don't count.
+Push-ups or squats, counted live by your camera. Your strictness level sets how low each rep must go.
 </div>
 
 <div class="step" markdown="1">
 ### Unlock
-Hit the target and the app opens.
+Hit the target and the app unlocks.
 </div>
 
 </div>

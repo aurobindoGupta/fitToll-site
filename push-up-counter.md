@@ -4,7 +4,8 @@ title: AI Push-Up Counter
 seo_title: "AI Push-Up Counter — Your Camera Counts the Reps | FitToll"
 description: >-
   A push-up counter that reads your elbow angle with on-device pose detection.
-  Half-reps don't count, nothing is recorded or uploaded, and it works offline.
+  Your strictness level sets how low a rep must go, nothing is recorded or
+  uploaded, and it works offline.
 eyebrow: Guide
 faq:
   - q: Does it count push-ups automatically?
@@ -17,10 +18,11 @@ faq:
       No. The counter reads the angle at your elbow, not motion. Shaking the
       phone, waving at it, or tapping the screen doesn't produce a rep, because
       none of that changes your elbow angle.
-  - q: Do half-reps count?
+  - q: How low does a rep have to go?
     a: >-
-      No. A rep lands only after you've been all the way down and all the way
-      back up. Stop halfway and the number doesn't move.
+      That depends on the strictness level. Beginner, the default, accepts a
+      shallower rep; Intermediate and Pro need you to go lower. Stop short of
+      your level's bottom and the number doesn't move.
   - q: Is my camera footage uploaded anywhere?
     a: >-
       No video is recorded and nothing is uploaded. Detection runs on your
@@ -46,20 +48,22 @@ The camera feeds an on-device pose model — Apple Vision on iOS, ML Kit on
 Android — which returns where your joints are, many times a second. From
 that, FitToll works out the angle at your elbow and follows it.
 
-A push-up is a shape the counter knows: arms straight at the top, bending
-past a threshold on the way down, bottoming out, then straightening back
-through the top. Complete that circuit and the number goes up. Angles are
-smoothed across recent frames, so one bad reading can't nudge the count.
+A push-up is a shape the counter knows: the top, past a threshold on the way
+down, the bottom your strictness level sets, then back through the top.
+Complete that circuit and the number goes up. Angles are smoothed across
+recent frames, so one bad reading can't nudge the count.
 
 ## What counts as a rep
 
-Half-reps don't. Go partway down and come back up and the counter has
-watched you leave the top and return without ever reaching the bottom, so
-nothing lands.
+A rep that stops short doesn't. Your strictness level sets where the bottom
+is. Go partway there and come back up, and the counter has watched you leave
+the top and return without reaching the bottom, so nothing lands.
 
-There's a form check at the bottom too. Your hip angle has to stay above a
-minimum, which is the difference between a push-up and a sag. Break form
-down there and FitToll says so instead of quietly banking the rep.
+In side view there's a form check at the bottom too: FitToll checks that
+your hip angle stays above a minimum, which is the difference between a
+push-up and a sag. Break form down there and FitToll says so. On
+Intermediate and Pro that rep doesn't count; on Beginner it still does.
+Front view counts reps only, with no form check.
 
 ## Three strictness levels
 

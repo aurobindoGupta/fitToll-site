@@ -3,7 +3,7 @@ layout: page
 title: Exercise App Blocker
 seo_title: "Exercise App Blocker for iPhone and Android | FitToll"
 description: >-
-  An app blocker that asks for push-ups or squats before a blocked app opens.
+  An app blocker that asks for push-ups or squats before a blocked app unlocks.
   Your camera counts the reps on-device. Free on iPhone and Android.
 eyebrow: Guide
 faq:
@@ -34,7 +34,7 @@ faq:
 
 An exercise app blocker puts a physical cost between you and the app you
 open without thinking. FitToll's cost is push-ups or squats, counted by
-your camera before the blocked app will open.
+your camera before the blocked app unlocks.
 
 ## How the gate works
 
@@ -43,8 +43,8 @@ it.
 
 The camera watches you through an on-device pose model — Apple Vision on
 iOS, Google ML Kit on Android. It reads the angles at your joints and
-counts a rep when you complete the full range of movement. When you reach
-your rep target, the blocked app opens.
+counts a rep when you go down as far as your strictness level requires and
+come back up. When you reach your rep target, the blocked app unlocks.
 
 There is no button that skips this.
 
@@ -55,14 +55,15 @@ makes it trivially cheatable, and it also makes it wrong — it cannot tell a
 push-up from a phone bouncing in a pocket.
 
 FitToll reads the geometry of your body instead. Push-ups are counted from
-your elbow angle, with a hip-angle check at the bottom that separates a
-push-up from a sag. Squats calibrate to your body and your distance from the
-camera at the start of every session, then count from knee angle.
+your elbow angle, with a hip-angle check at the bottom that flags a sag (on
+Intermediate and Pro a sagging rep does not count). Squats calibrate to your
+body and your distance from the camera at the start of every session, then
+count from knee angle.
 
 Two consequences follow. Shaking the phone, waving at the camera, or tapping
 the screen produces no reps, because none of those change a joint angle. And
-half-reps do not count — the rep lands only after you have been all the way
-down and all the way back up.
+a rep lands only after you go down as far as your strictness level requires
+and come back up.
 
 ## Three strictness levels
 

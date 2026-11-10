@@ -11,7 +11,8 @@ faq:
     a: >-
       It finds where your joints are in each camera frame. FitToll turns those
       positions into angles — your elbow for push-ups, your knees for squats —
-      and counts a rep when the angle travels through a full range.
+      and counts a rep when you go down as far as your strictness level requires
+      and come back up.
   - q: Which AI does it use?
     a: >-
       Apple Vision on iOS and Google's ML Kit pose detection on Android. Both
@@ -48,32 +49,34 @@ counter reading your elbow angle can, because a shaken phone doesn't bend
 your arm. Waving at the camera doesn't either. Neither does tapping the
 screen.
 
-## A rep is a full range
+## A rep is a full circuit
 
-The counter follows your angle through a circuit: top, past a threshold
-going down, bottom, then back through the top. Only the complete trip
-counts. Halfway down and back up leaves the number alone.
+The counter follows the movement through a circuit: top, past a threshold
+going down, the bottom your strictness level sets, then back through the
+top. Only the complete trip counts. Stop short of that bottom and the number
+stays put.
 
 Readings are smoothed across recent frames, so one glitchy frame can't
 invent a rep or drop one.
 
 ## It measures you, not a template
 
-Squats calibrate at the start of every session — the counter looks at you
-standing where you actually are, at whatever distance the phone happens to
-be, and scales to that. Heights and room sizes differ; a fixed threshold
-would work for one body and fail for the next.
+In front view, squats calibrate at the start of every session — the counter
+looks at you standing where you actually are, at whatever distance the phone
+happens to be, and scales to that. Heights and room sizes differ; a fixed
+threshold would work for one body and fail for the next.
 
 On top of that sit three strictness levels. Beginner, Intermediate and Pro
 move how far counts as far, so the count stays honest without being
 useless to whoever is doing it.
 
-## Push-ups check form, too
+## Side view checks form, too
 
-For push-ups there's a second gate at the bottom of the movement: your hip
-angle has to hold. That's what tells a push-up apart from a sag. For
-squats, form coaching comes from the side view, where depth and forward
-lean are actually visible.
+In side view, push-ups also get a hip check at the bottom of the movement,
+which tells a push-up apart from a sag. On Intermediate and Pro a sagging
+rep doesn't count; on Beginner FitToll says so and still counts it. For
+squats, the form check comes from the side view, where forward lean is
+visible.
 
 ## On-device, and that's the point
 

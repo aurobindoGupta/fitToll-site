@@ -59,7 +59,8 @@ past:
   finish an exercise unlock. More on
   [why there is no skip button]({{ '/no-skip-button/' | relative_url }}).
 - **Reps that cannot be faked.** Counting reads joint angles rather than
-  motion, and half-reps do not count.
+  motion, and a rep counts only when it goes as low as your strictness level
+  requires.
 - **Nothing leaves the phone.** Pose detection runs on-device and works in
   airplane mode. No video is recorded or uploaded.
 

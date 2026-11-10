@@ -3,8 +3,9 @@ layout: page
 title: AI Squat Counter
 seo_title: "AI Squat Counter — Camera Counts Your Squats | FitToll"
 description: >-
-  A squat counter that watches your knees with on-device pose detection. It
-  calibrates to you each session, half-reps don't count, and nothing is uploaded.
+  A squat counter that watches your knees with on-device pose detection. Your
+  strictness level sets how deep each squat must go, front view calibrates to
+  you each session, and nothing is uploaded.
 eyebrow: Guide
 faq:
   - q: Where do I put the phone?
@@ -15,16 +16,17 @@ faq:
       camera sees your full body side-on.
   - q: What's the difference between front and side view?
     a: >-
-      Front view counts reps. Side view counts reps and checks your form, since
-      depth and lean are much easier to read from the side.
+      Front view counts reps. Side view counts reps and checks your forward
+      lean, which is much easier to see from the side.
   - q: Does it count squats automatically?
     a: >-
       Yes. Start a session and every rep is counted as you stand back up. There's
       nothing to tap.
-  - q: Do half-reps count?
+  - q: How deep do I have to squat?
     a: >-
-      No. You have to go down and come back up. Dipping partway leaves the count
-      where it was.
+      That depends on the strictness level. Beginner, the default, accepts the
+      shallowest squat; Intermediate and Pro need you to go lower. Go down that
+      far and come back up; stopping short leaves the count where it was.
   - q: Are squats free?
     a: >-
       Yes. Both push-ups and squats are included at no cost. Premium
@@ -40,17 +42,17 @@ A squat is harder to count than a push-up. Bodies are different heights,
 phones sit at different distances, and depth is the whole question. FitToll
 handles that by measuring you first.
 
-## It calibrates to you
+## Front view calibrates to you
 
-At the start of a session the counter watches you standing and works out
-what your normal looks like from where the phone happens to be. Everything
-after that is measured against you, at that distance, in that session —
-not against a fixed number that assumes a particular body at a particular
-range.
+At the start of a front-view session the counter watches you standing and
+works out what your normal looks like from where the phone happens to be.
+Everything after that is measured against you, at that distance, in that
+session — not against a fixed number that assumes a particular body at a
+particular range.
 
-The signal it tracks is knee-based and scaled to your own proportions, so
-someone tall standing further back and someone short standing closer both
-get counted properly.
+In front view the signal is your hip height measured against your knee
+height, so it scales to your own proportions. Someone tall standing further
+back and someone short standing closer both get counted properly.
 
 ## Front view or side view
 
@@ -59,14 +61,13 @@ get counted properly.
 looking down at you and can't see how deep you actually went.
 
 **Side view** counts reps *and* checks your form. Prop the phone at waist
-height, 4–6 feet away, so it sees your full body side-on. Depth and forward
-lean read much more clearly from the side, which is why form coaching lives
-there.
+height, 4–6 feet away, so it sees your full body side-on. Forward lean reads
+much more clearly from the side, which is why the form check lives there.
 
 Pick whichever suits the room. Front view is usually easier to set up;
 side view tells you more.
 
-## Half-reps don't count
+## How deep is deep enough
 
 Down and back up, or nothing. A dip that never reaches the bottom is a
 movement the counter has seen start and abandon, so the number stays put.

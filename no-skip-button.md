@@ -83,11 +83,12 @@ three are on the free tier, for both exercises.
 
 The counter reads joint angles rather than motion, so the reps themselves
 cannot be faked. Shaking the phone, waving at the camera, or tapping the
-screen changes no angle and produces no rep. Half-reps do not count: the rep
-lands only after full range, down and back up.
+screen changes no angle and produces no rep. A rep lands only after you go
+down as far as your strictness level requires and come back up.
 
-Push-ups add a hip-angle check at the bottom, which is what separates a
-push-up from a sag.
+In side view, push-ups add a hip-angle check at the bottom that flags a sag.
+On Intermediate and Pro a sagging rep does not count; on Beginner it still
+counts.
 
 This matters for the same reason the missing skip button matters. A gate you
 can talk your way past is not a gate.
