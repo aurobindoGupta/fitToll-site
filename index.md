@@ -34,7 +34,7 @@ faq:
     a: >-
       Yes. It's on Google Play, and on the App Store for iPhone. Android 8.0 or
       later, iOS 16 or later.
-  - q: What does it cost?
+  - q: Is FitToll free?
     a: >-
       Free to download. The free tier blocks one app and includes both
       exercises. Premium is $5.99/month or $29.99/year and lifts the one-app

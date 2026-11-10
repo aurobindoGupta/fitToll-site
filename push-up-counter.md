@@ -30,7 +30,7 @@ faq:
     a: >-
       No. Tap Test Exercise on the home screen and you get a counting session on
       its own, without blocking anything.
-  - q: What does it cost?
+  - q: Is the push-up counter free?
     a: >-
       FitToll is free to download and both exercises are included. Premium
       ($5.99/month or $29.99/year) lifts the one-app limit on blocking. It
