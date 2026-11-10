@@ -56,6 +56,8 @@
   <meta property="og:title" content="{{ page.seo_title | default: site.title }}">
   <meta name="twitter:title" content="{{ page.seo_title | default: site.title }}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:alt" content="{{ site.og_image_alt | escape }}">
+  <meta name="twitter:image:alt" content="{{ site.og_image_alt | escape }}">
   {%- if page.robots %}
   <meta name="robots" content="{{ page.robots }}">
   {%- endif %}
@@ -67,8 +69,8 @@
     sameAs lives here rather than on seo-tag's WebSite node, which asserted
     the App Store page IS this website.
 
-    Deliberately NO aggregateRating. The app has zero ratings; inventing one
-    is a structured-data violation and a lie, and copying the store averages
+    Deliberately NO aggregateRating. Inventing one is a structured-data
+    violation and a lie, and copying the store averages
     is separately banned ("Don't aggregate reviews or ratings from other
     websites"). The cost is that the app is ineligible for a Software App
     rich result, which requires a rating. That trade is correct.

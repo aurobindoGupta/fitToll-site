@@ -35,6 +35,11 @@ header_pages:
 titles_from_headings:
   strip_title: false
 
+# Share-card alt text; emitted in head.html, not in image: (alt is invalid on schema.org ImageObject).
+og_image_alt: >-
+  FitToll — pay the toll to scroll. Camera-verified push-ups or squats
+  to open the apps you doomscroll.
+
 # Social share card. Set via front-matter defaults rather than a top-level
 # `image:` key -- defaults is the mechanism jekyll-seo-tag documents, and it
 # applies the card to every page including 404.
@@ -46,9 +51,6 @@ defaults:
         path: /assets/og-card.png
         width: 1200
         height: 630
-        alt: >-
-          FitToll — pay the toll to scroll. Camera-verified push-ups or squats
-          to open the apps you doomscroll.
 
 # Emitted as sameAs, tying this domain to both store listings as one entity.
 # Only URLs verified to exist — no placeholder social profiles.
