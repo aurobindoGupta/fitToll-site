@@ -42,7 +42,6 @@ defaults:
   - scope:
       path: ""
     values:
-      last_modified_at: 2026-09-21
       image:
         path: /assets/og-card.png
         width: 1200
