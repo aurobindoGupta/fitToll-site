@@ -8,7 +8,13 @@
     title=false so each page can set its own via seo_title. seo-tag's own
     format is "<page.title> | <site.title>", which cannot carry keywords.
   {%- endcomment -%}
-  {%- seo title=false -%}
+  {%- capture seo_tags -%}{%- seo title=false -%}{%- endcapture -%}
+  {%- assign seo_lines = seo_tags | newline_to_br | split: '<br />' -%}
+  {%- for line in seo_lines -%}
+    {%- unless line contains 'property="og:title"' or line contains 'property="twitter:title"' or line contains 'name="twitter:card"' %}
+{{ line | strip }}
+    {%- endunless -%}
+  {%- endfor -%}
   <title>{{ page.seo_title | default: site.title }}</title>
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   {%- feed_meta -%}
@@ -48,8 +54,9 @@
   {%- comment -%}
     seo-tag is called with title=false so each page can set a keyword-bearing
     seo_title. That also leaves og:title falling back to the bare page.title,
-    which made the homepage share card read just "FitToll". Re-emit both from
-    seo_title; a later duplicate wins in the parsers that matter.
+    which made the homepage share card read just "FitToll". seo-tag's own
+    og:title / twitter:title / twitter:card lines are filtered out above, so
+    these are the only ones.
     twitter:card is hard-coded because there is no @handle -- the twitter block
     in _config.yml made seo-tag emit twitter:site content="@" on every page.
   {%- endcomment -%}
