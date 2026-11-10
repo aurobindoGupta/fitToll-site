@@ -12,7 +12,7 @@ faq:
     a: >-
       On-device pose detection tracks your body in the camera feed. In side
       view it reads your elbow angle; in front view it measures how far your
-      shoulders drop. A rep counts only when you go as low as your strictness
+      shoulders drop. A rep counts when you go as low as your strictness
       level requires and come back up. More on how that works in
       [AI rep counter](/ai-rep-counter/).
   - q: Can I skip the exercise?

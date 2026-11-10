@@ -83,7 +83,7 @@ three are on the free tier, for both exercises.
 
 The counter reads your body with on-device pose detection, not taps or the
 phone's motion sensors, so the camera has to see you move. A rep
-lands only after you go down as far as your strictness level requires and
+lands when you go down as far as your strictness level requires and
 come back up.
 
 In side view, push-ups add a hip-angle check at the bottom that flags a sag.

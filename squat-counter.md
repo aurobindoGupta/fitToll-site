@@ -15,8 +15,8 @@ faq:
       camera sees your full body side-on.
   - q: What's the difference between front and side view?
     a: >-
-      Front view counts reps. Side view counts reps and checks your forward
-      lean, which is much easier to see from the side.
+      Both count reps. Front view calibrates to you at the start of each
+      session; side view reads your knee angle from the side.
   - q: Does it count squats automatically?
     a: >-
       Yes. Start a session and every rep is counted as you stand back up. There's
@@ -59,12 +59,10 @@ back and someone short standing closer both get counted properly.
 4–6 feet away, whole body in shot. Keep it low — a camera up on a shelf is
 looking down at you and can't see how deep you actually went.
 
-**Side view** counts reps *and* checks your form. Prop the phone at waist
-height, 4–6 feet away, so it sees your full body side-on. Forward lean reads
-much more clearly from the side, which is why the form check lives there.
+**Side view** counts reps from your knee angle. Prop the phone at waist
+height, 4–6 feet away, so it sees your full body side-on.
 
-Pick whichever suits the room. Front view is usually easier to set up;
-side view tells you more.
+Pick whichever suits the room. Front view is usually easier to set up.
 
 ## How deep is deep enough
 

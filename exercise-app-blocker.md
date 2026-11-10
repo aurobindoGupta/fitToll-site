@@ -61,7 +61,7 @@ squats from your knee angle. In front view, reps count from how far your
 shoulders (push-ups) or hips (squats) drop, and squats calibrate to your
 body and your distance from the camera at the start of every session.
 
-Two consequences follow. Taps produce no reps: the camera has to see you move. And a rep lands only after you go down as far as your
+Two consequences follow. Taps produce no reps: the camera has to see you move. And a rep lands when you go down as far as your
 strictness level requires and come back up.
 
 ## Three strictness levels

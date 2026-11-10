@@ -59,7 +59,7 @@ past:
   finish an exercise unlock. More on
   [why there is no skip button]({{ '/no-skip-button/' | relative_url }}).
 - **Reps counted from your body.** On-device pose detection does the
-  counting, not taps or the phone's motion sensors, and a rep counts only
+  counting, not taps or the phone's motion sensors, and a rep counts
   when it goes as low as your strictness level requires.
 - **Camera frames stay on the phone.** Pose detection runs on-device and
   works in airplane mode. No video is recorded or uploaded.

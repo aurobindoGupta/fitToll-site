@@ -17,7 +17,7 @@ Gupta. Tagline: "Pay the toll to scroll."
   squats); in front view it counts from how far your shoulders (push-ups) or
   hips (squats) drop. It does not count taps or read the phone's motion
   sensors.
-- A rep counts only when you go down as far as your strictness level requires
+- A rep counts when you go down as far as your strictness level requires
   and come back up. Beginner, the default, accepts shallower reps than
   Intermediate and Pro.
 - In side view, push-ups add a hip-angle form check at the bottom that flags a

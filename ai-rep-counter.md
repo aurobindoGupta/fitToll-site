@@ -75,9 +75,7 @@ useless to whoever is doing it.
 
 In side view, push-ups also get a hip check at the bottom of the movement,
 which tells a push-up apart from a sag. On Intermediate and Pro a sagging
-rep doesn't count; on Beginner FitToll says so and still counts it. For
-squats, the form check comes from the side view, where forward lean is
-visible.
+rep doesn't count; on Beginner FitToll says so and still counts it.
 
 ## On-device, and that's the point
 
