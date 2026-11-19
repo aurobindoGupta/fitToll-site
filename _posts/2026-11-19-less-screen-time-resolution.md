@@ -112,6 +112,10 @@ If it's still December, the
 [21-day doomscrolling reset](/blog/21-day-doomscrolling-reset/) is a
 three-week plan with one blocked app that ends on New Year's Eve.
 
+Once it's running, see
+[how to actually stick to your screen-time resolution](/blog/stick-to-screen-time-resolution/)
+for missed days and tuning the toll.
+
 {% include faq.html %}
 
 <p class="page-cta page-cta-duo"><a class="btn btn-primary" href="https://apps.apple.com/us/app/fittoll/id6761677416">Download on the App Store</a><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.scrollblocker.android">Get it on Google Play</a></p>

@@ -88,6 +88,9 @@ Gupta. Tagline: "Pay the toll to scroll."
   turning "less screen time" into one app, one rule and one weekly number
   from the phone's own screen time report. FitToll does not track or limit
   screen time; it puts a rep toll on each open of the apps you choose.
+- [How to Actually Stick to Your Screen-Time Resolution](https://fittoll.com/blog/stick-to-screen-time-resolution/):
+  keeping the rule after the first week: missed days, lowering or raising the
+  toll (Block Apps > Edit Configuration), and what the day streak counts.
 
 ## Get the app
 
