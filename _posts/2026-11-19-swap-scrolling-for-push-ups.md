@@ -1,5 +1,6 @@
 ---
 title: "Swap Scrolling for Push-Ups: A New Habit for the New Year"
+date: 2026-11-19 09:00:00 +0000
 seo_title: "Push-Ups Instead of Scrolling: A New Year Habit | FitToll"
 description: >-
   A New Year habit that doesn't need a new time slot: every time you open the

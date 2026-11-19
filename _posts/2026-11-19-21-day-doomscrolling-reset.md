@@ -1,5 +1,6 @@
 ---
 title: The 21-Day Doomscrolling Reset Before 2027
+date: 2026-11-19 09:01:00 +0000
 seo_title: "21-Day Screen Time Challenge Before 2027 | FitToll"
 description: >-
   A 21-day screen time challenge from December 11 to New Year's Eve. Cut back
