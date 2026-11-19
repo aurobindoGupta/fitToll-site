@@ -51,6 +51,15 @@ defaults:
         path: /assets/og-card.png
         width: 1200
         height: 630
+  # Blog posts: the year stays out of the URL so a post can be refreshed next season.
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: page
+      permalink: /blog/:title/
+      eyebrow: Blog
+      author: Aurobindo Gupta
 
 # Emitted as sameAs, tying this domain to both store listings as one entity.
 # Only URLs verified to exist — no placeholder social profiles.

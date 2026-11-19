@@ -70,6 +70,8 @@ Gupta. Tagline: "Pay the toll to scroll."
   counts as a rep, the side-view hip-angle form check.
 - [Squat counter](https://fittoll.com/squat-counter/): front-view calibration,
   front view vs side view, camera placement.
+- [Blog](https://fittoll.com/blog/): articles on doomscrolling, screen time and
+  phone habits.
 - [Privacy policy](https://fittoll.com/privacy-policy/)
 - [Terms of use](https://fittoll.com/terms-of-use/)
 
