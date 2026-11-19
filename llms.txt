@@ -75,6 +75,13 @@ Gupta. Tagline: "Pay the toll to scroll."
 - [Privacy policy](https://fittoll.com/privacy-policy/)
 - [Terms of use](https://fittoll.com/terms-of-use/)
 
+## Articles
+
+- [The 21-Day Doomscrolling Reset Before 2027](https://fittoll.com/blog/21-day-doomscrolling-reset/):
+  a 21-day plan from December 11 to New Year's Eve with one blocked app.
+  Habit research estimated 18 to 254 days to automaticity, so 21 days is a
+  start.
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/fittoll/id6761677416)

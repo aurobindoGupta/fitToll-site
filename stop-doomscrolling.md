@@ -76,6 +76,10 @@ A third is refused. The full rules are in [no skip button](/no-skip-button/).
 - Run **Test Exercise** from the home screen to get your phone position right
   before it matters.
 
+Starting before New Year? Try the
+[21-day doomscrolling reset](/blog/21-day-doomscrolling-reset/), from
+December 11 to New Year's Eve.
+
 {% include faq.html %}
 
 <p class="page-cta page-cta-duo"><a class="btn btn-primary" href="https://apps.apple.com/us/app/fittoll/id6761677416">Download on the App Store</a><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.scrollblocker.android">Get it on Google Play</a></p>
