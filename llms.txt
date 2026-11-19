@@ -84,6 +84,10 @@ Gupta. Tagline: "Pay the toll to scroll."
 - [Swap Scrolling for Push-Ups](https://fittoll.com/blog/swap-scrolling-for-push-ups/):
   a New Year habit swap where opening a blocked app costs 5 to 50 push-ups or
   squats. FitToll is a toll, not a workout plan.
+- [New Year's Resolution for 2027: Less Screen Time](https://fittoll.com/blog/less-screen-time-resolution/):
+  turning "less screen time" into one app, one rule and one weekly number
+  from the phone's own screen time report. FitToll does not track or limit
+  screen time; it puts a rep toll on each open of the apps you choose.
 
 ## Get the app
 

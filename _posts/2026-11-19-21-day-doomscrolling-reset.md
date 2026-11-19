@@ -101,6 +101,9 @@ January. If the one app went
 well, you can add the next one: Premium ($5.99/month or $29.99/year) lifts the
 one-app limit.
 
+To turn it into a resolution for the new year, see
+[less screen time in 2027](/blog/less-screen-time-resolution/).
+
 For how FitToll works as a scroll blocker, see
 [stop doomscrolling](/stop-doomscrolling/).
 
