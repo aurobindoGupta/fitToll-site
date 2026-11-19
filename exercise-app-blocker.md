@@ -71,6 +71,9 @@ before it accepts a rep. All three are available on the free tier. Strictness
 is about what counts as a rep, not about how many reps you owe — that number
 is yours to set.
 
+Building a New Year habit around it? See
+[swap scrolling for push-ups](/blog/swap-scrolling-for-push-ups/).
+
 ## The clock does not pause
 
 FitToll's unlock window runs on real time. Earn fifteen minutes and you get
