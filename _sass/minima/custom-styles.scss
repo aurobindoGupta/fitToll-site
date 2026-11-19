@@ -688,11 +688,13 @@ body[data-drawer-open="true"] { overflow: hidden; }
 .site-footer-tag { color: var(--text-muted); }
 .site-footer-nav {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 .site-footer-nav a {
   color: var(--text-muted);
   font-size: 13px;
+  white-space: nowrap;
 }
 .site-footer-nav a:hover {
   color: var(--text-strong);
@@ -710,6 +712,7 @@ body[data-drawer-open="true"] { overflow: hidden; }
     text-align: center;
     gap: 12px;
   }
+  .site-footer-nav { justify-content: center; }
 }
 
 /* ==================================================================
