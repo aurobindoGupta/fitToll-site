@@ -61,6 +61,21 @@ specific app.
 
 That is the whole resolution: one app, one rule, one number.
 
+## How to spend less time on social media
+
+"Less social media" and "no social media" are the same resolution at two
+strengths, and the steps above work for both.
+
+- **Less social media:** if a social media app is at the top of your phone's
+  report, make it your one app. Opening it costs reps, so each visit is a
+  choice instead of a reflex.
+- **No social media:** deleting the app is the simplest way, and you don't
+  need a blocker for that. A rep toll fits the middle ground: you keep the
+  app for messages or groups, but opening it costs something.
+
+The free tier blocks one app. Blocking a second social media app needs
+Premium.
+
 ## Rules you can keep, and who keeps them
 
 Some rules need an app to enforce them. Others you keep yourself. Be clear
