@@ -43,6 +43,13 @@ your camera before the blocked app unlocks.
 You pick the apps you want blocked. When you open one, FitToll's gate covers
 it.
 
+On iPhone, FitToll blocks apps through Apple's Screen Time system, so it asks
+for Screen Time access. On Android, it uses the Usage Access permission to
+see when a blocked app opens.
+
+It isn't a screen time app in the usual sense: there are no daily time limits
+or schedules. Each unlock costs reps instead.
+
 The camera watches you through an on-device pose model — Apple Vision on
 iOS, Google ML Kit on Android. It tracks your joints and counts a rep when
 you go down as far as your strictness level requires and come back up. When you reach your rep target, the blocked app unlocks.
