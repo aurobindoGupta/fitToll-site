@@ -84,10 +84,19 @@ there are two emergency bypasses a day. Each one doubles the reps for every
 blocked app, up to four times the usual number, until you finish one exercise
 unlock. The full rules are in [no skip button](/no-skip-button/).
 
-## Week 3 (December 25–31): see what it cost
+## Week 3 (December 25–31): Christmas week
 
-The last week of the year is the test: days off, long evenings, the phone
-always within reach.
+Christmas week is the real test: days off, family around, long evenings, and
+the phone always within reach. Decide how you'll handle it before Christmas
+Day, not during it:
+
+- **Keep the gate on.** FitToll has no holiday pause. Blocking stays on
+  unless you turn it off yourself.
+- **Away from home?** Squats need only room to stand, and both exercises are
+  free.
+
+More on trips and hard days in
+[how to stick to your screen-time resolution](/blog/stick-to-screen-time-resolution/).
 
 FitToll's home screen keeps a running total of the push-ups and squats you
 did to unlock apps, and a day streak for each day in a row you finished an
