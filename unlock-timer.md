@@ -9,6 +9,11 @@ eyebrow: Guide
 redirect_from:
   - /active-use-timer/
 faq:
+  - q: Do I earn screen time with FitToll?
+    a: >-
+      Yes, one unlock at a time. Your reps open one window of real time for the
+      app you unlocked: up to 15 minutes on the free tier, or up to 2 hours on
+      Premium. You can't build up a balance of minutes to spend later.
   - q: When does the unlock timer start?
     a: >-
       The moment the app unlocks, as soon as your reps are done.
@@ -31,6 +36,9 @@ faq:
 
 FitToll's unlock window is a fixed stretch of real time. It starts the moment
 the app unlocks and keeps running whether or not you are in the app.
+
+You earn that screen time with reps, one window at a time. There is no
+balance of minutes to save up and spend later.
 
 ## Why a fixed window
 
