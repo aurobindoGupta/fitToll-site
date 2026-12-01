@@ -91,6 +91,11 @@ Gupta. Tagline: "Pay the toll to scroll."
 - [How to Actually Stick to Your Screen-Time Resolution](https://fittoll.com/blog/stick-to-screen-time-resolution/):
   keeping the rule after the first week: missed days, lowering or raising the
   toll (Block Apps > Edit Configuration), and what the day streak counts.
+- [How to Reduce Screen Time (Without Deleting Your Apps)](https://fittoll.com/blog/how-to-reduce-screen-time/):
+  the phone's own report, the limits built into iPhone (iOS 27 Time
+  Allowances and Screen Time Schedule; iOS 26 App Limits and Downtime) and
+  Android (Digital Wellbeing), and a rep toll on each open. FitToll does not
+  track or limit screen time.
 
 ## Get the app
 

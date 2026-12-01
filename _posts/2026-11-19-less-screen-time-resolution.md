@@ -96,7 +96,9 @@ about which is which.
 - Notifications off for the app you chose.
 
 FitToll doesn't do schedules, daily time limits or screen-time tracking. Your
-phone's own report is where you see whether your time changed.
+phone's own report is where you see whether your time changed. For the limits
+built into iPhone and Android, see
+[how to reduce screen time](/blog/how-to-reduce-screen-time/).
 
 ## Where FitToll fits
 
