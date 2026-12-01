@@ -10,4 +10,4 @@ source "https://rubygems.org"
 # Gemfile.lock is deliberately not tracked (see .gitignore) — Pages resolves
 # server-side, and a lock generated on an older Ruby silently pins BELOW
 # production (2.6 resolves github-pages 231 / jekyll 3.9.5, not 232 / 3.10.0).
-gem "github-pages", "~> 232", group: :jekyll_plugins
+gem "github-pages", "~> 233", group: :jekyll_plugins
